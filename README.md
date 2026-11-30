@@ -7,6 +7,8 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/kabeerul-ali/kabeerul-ali/developer/assets/developer-hero.svg" width="100%" alt="Animated developer profile banner" />
 
+  <img src="https://res.cloudinary.com/dfjttwg1q/image/upload/c_fill,g_face,w_520,h_520/v1795849472/single-school/mqpjawalyuxcdm2da3xg.png" width="220" alt="Kabeerul Ali profile portrait" />
+
   <h1>Hey, I'm Kabeerul Ali 👋</h1>
   <h3>Full-Stack MERN Developer · Building thoughtful web experiences</h3>
 
