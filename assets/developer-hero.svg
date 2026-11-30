@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Kabeerul Ali — Full-Stack Developer</title>
+  <desc id="desc">Animated dark developer profile banner with a portrait, orbiting accent rings, floating code symbols and a glowing terminal panel.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080d1b"/><stop offset=".55" stop-color="#111b35"/><stop offset="1" stop-color="#17102d"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b31"/><stop offset="1" stop-color="#0b1222"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="portrait"><circle cx="930" cy="246" r="126"/></clipPath>
+  </defs>
+  <rect width="1200" height="520" rx="30" fill="url(#bg)"/>
+  <circle cx="1050" cy="40" r="210" fill="#4338ca" opacity=".12"/>
+  <circle cx="160" cy="480" r="260" fill="#0284c7" opacity=".10"/>
+  <path d="M0 420 Q300 350 600 450 T1200 390" fill="none" stroke="#64748b" opacity=".12"/>
+  <g font-family="monospace" font-size="17" fill="#7dd3fc" opacity=".72">
+    <text x="64" y="78">&lt;developer /&gt;</text><text x="690" y="92">{ }</text><text x="1080" y="430">0101</text>
+  </g>
+  <g transform="translate(72 130)">
+    <text x="0" y="0" fill="#93c5fd" font-family="monospace" font-size="16" letter-spacing="4">HELLO, WORLD! I'M</text>
+    <text x="0" y="72" fill="#f8fafc" font-family="Arial, sans-serif" font-size="54" font-weight="700">Kabeerul Ali</text>
+    <text x="2" y="116" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="23">Full-Stack MERN Developer</text>
+    <rect x="0" y="151" width="420" height="2" rx="1" fill="url(#accent)" opacity=".8"/>
+    <g font-family="monospace" font-size="17" fill="#c4b5fd">
+      <text x="0" y="198">const mindset = "build · learn · improve";</text>
+      <text x="0" y="232" fill="#a5b4fc">while (curious) { createSomething(); }</text>
+    </g>
+    <g transform="translate(0 278)" font-family="Arial,sans-serif" font-size="14" font-weight="600">
+      <rect width="118" height="34" rx="17" fill="#0c4a6e" stroke="#38bdf8" stroke-opacity=".55"/><text x="59" y="22" fill="#bae6fd" text-anchor="middle">REACT</text>
+      <rect x="130" width="118" height="34" rx="17" fill="#312e81" stroke="#818cf8" stroke-opacity=".55"/><text x="189" y="22" fill="#c7d2fe" text-anchor="middle">NODE.JS</text>
+      <rect x="260" width="118" height="34" rx="17" fill="#14532d" stroke="#4ade80" stroke-opacity=".55"/><text x="319" y="22" fill="#bbf7d0" text-anchor="middle">MONGODB</text>
+    </g>
+  </g>
+  <g>
+    <circle cx="930" cy="246" r="156" fill="none" stroke="#64748b" stroke-opacity=".28" stroke-dasharray="5 12">
+      <animateTransform attributeName="transform" type="rotate" from="0 930 246" to="360 930 246" dur="32s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="930" cy="246" r="139" fill="none" stroke="url(#accent)" stroke-width="2" stroke-dasharray="120 750" filter="url(#glow)">
+      <animateTransform attributeName="transform" type="rotate" from="0 930 246" to="-360 930 246" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="930" cy="246" r="126" fill="#0f172a" stroke="#94a3b8" stroke-opacity=".5" stroke-width="2"/>
+    <image href="https://res.cloudinary.com/dfjttwg1q/image/upload/v1795849472/single-school/mqpjawalyuxcdm2da3xg.png" x="804" y="120" width="252" height="252" preserveAspectRatio="xMidYMid slice" clip-path="url(#portrait)"/>
+    <circle cx="930" cy="246" r="132" fill="none" stroke="url(#accent)" stroke-width="3" opacity=".8"/>
+    <circle cx="1058" cy="202" r="7" fill="#38bdf8" filter="url(#glow)"><animate attributeName="opacity" values=".3;1;.3" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="814" cy="324" r="6" fill="#a78bfa" filter="url(#glow)"><animate attributeName="opacity" values="1;.25;1" dur="2.8s" repeatCount="indefinite"/></circle>
+  </g>
+  <g transform="translate(760 410)">
+    <rect width="350" height="62" rx="14" fill="url(#panel)" stroke="#64748b" stroke-opacity=".35"/>
+    <circle cx="22" cy="21" r="5" fill="#fb7185"/><circle cx="40" cy="21" r="5" fill="#fbbf24"/><circle cx="58" cy="21" r="5" fill="#4ade80"/>
+    <text x="22" y="46" fill="#a5f3fc" font-family="monospace" font-size="13">$ npm run build<tspan fill="#c4b5fd"><animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/> ▍</tspan></text>
+  </g>
+  <g fill="#e0e7ff" opacity=".55"><circle cx="650" cy="190" r="2"><animate attributeName="cy" values="190;175;190" dur="4s" repeatCount="indefinite"/></circle><circle cx="1120" cy="300" r="3"><animate attributeName="cy" values="300;282;300" dur="5s" repeatCount="indefinite"/></circle><circle cx="690" cy="360" r="2"><animate attributeName="cy" values="360;345;360" dur="3.5s" repeatCount="indefinite"/></circle></g>
+</svg>
