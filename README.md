@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td width="30%" align="center" valign="middle">
-      <img src="https://res.cloudinary.com/dfjttwg1q/image/upload/v1795849472/single-school/mqpjawalyuxcdm2da3xg.png" width="240" alt="Kabeerul Ali — profile portrait" />
+      <img src="./assets/neon-developer-rotation.gif" width="100%" alt="Kabeerul Ali — animated neon developer portrait" />
     </td>
     <td width="70%" valign="middle">
       <h1>Hi, I'm Kabeerul Ali 👋</h1>
