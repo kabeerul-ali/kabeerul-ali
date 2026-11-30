@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="t d">
+<title id="t">Kabeerul Ali — Beyond the ordinary</title>
+<desc id="d">Cinematic animated developer portrait with luminous orbital rings, particles, moving light beams and a futuristic interface.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050816"/><stop offset=".48" stop-color="#10152c"/><stop offset="1" stop-color="#170b2d"/></linearGradient>
+ <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22d3ee"/><stop offset=".48" stop-color="#818cf8"/><stop offset="1" stop-color="#e879f9"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fef08a"/><stop offset=".5" stop-color="#f0abfc"/><stop offset="1" stop-color="#67e8f9"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#6366f1" stop-opacity=".34"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/></radialGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="12"/></filter>
+ <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <clipPath id="portraitClip"><circle cx="900" cy="282" r="172"/></clipPath>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#94a3b8" stroke-opacity=".09" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="620" rx="34" fill="url(#bg)"/>
+<rect width="1200" height="620" rx="34" fill="url(#grid)"/>
+<circle cx="900" cy="282" r="300" fill="url(#halo)"/>
+<circle cx="130" cy="570" r="240" fill="#0891b2" opacity=".10" filter="url(#blur)"/>
+<path d="M0 490 Q300 370 590 490 T1200 430" fill="none" stroke="url(#neon)" stroke-opacity=".24"/>
+<g opacity=".18" stroke="#a5b4fc" fill="none"><path d="M0 120H1200M0 500H1200"/><path d="M600 0V620"/></g>
+<g transform="translate(78 125)">
+ <text x="0" y="0" fill="#67e8f9" font-family="monospace" font-size="16" letter-spacing="6">THE NEXT VERSION OF ME</text>
+ <text x="-3" y="92" fill="#fff" font-family="Arial,sans-serif" font-size="72" font-weight="800" letter-spacing="-3">KABEERUL</text>
+ <text x="-3" y="169" fill="url(#gold)" font-family="Arial,sans-serif" font-size="72" font-weight="800" letter-spacing="-3">ALI<span fill="#fff">.</span></text>
+ <rect x="0" y="199" width="380" height="2" fill="url(#neon)"><animate attributeName="width" values="80;380;180;380" dur="6s" repeatCount="indefinite"/></rect>
+ <text x="2" y="244" fill="#dbeafe" font-family="Arial,sans-serif" font-size="23">FULL-STACK DEVELOPER</text>
+ <text x="2" y="282" fill="#94a3b8" font-family="monospace" font-size="15">I turn ambitious ideas into</text>
+ <text x="2" y="307" fill="#94a3b8" font-family="monospace" font-size="15">real, thoughtful digital products.</text>
+ <g transform="translate(0 365)" font-family="monospace" font-size="13">
+  <rect width="130" height="38" rx="19" fill="#0e7490" fill-opacity=".2" stroke="#22d3ee" stroke-opacity=".7"/><text x="65" y="24" text-anchor="middle" fill="#a5f3fc">BUILD</text>
+  <rect x="145" width="130" height="38" rx="19" fill="#6d28d9" fill-opacity=".2" stroke="#a78bfa" stroke-opacity=".7"/><text x="210" y="24" text-anchor="middle" fill="#ddd6fe">INNOVATE</text>
+  <rect x="290" width="130" height="38" rx="19" fill="#be185d" fill-opacity=".16" stroke="#f0abfc" stroke-opacity=".7"/><text x="355" y="24" text-anchor="middle" fill="#f5d0fe">EVOLVE</text>
+ </g>
+ <text x="0" y="465" fill="#64748b" font-family="monospace" font-size="12" letter-spacing="3">REACT  /  NODE  /  MONGODB  /  APIs</text>
+</g>
+<g>
+ <circle cx="900" cy="282" r="202" fill="none" stroke="#64748b" stroke-opacity=".25" stroke-dasharray="2 12">
+  <animateTransform attributeName="transform" type="rotate" from="0 900 282" to="360 900 282" dur="48s" repeatCount="indefinite"/>
+ </circle>
+ <ellipse cx="900" cy="282" rx="240" ry="92" fill="none" stroke="url(#neon)" stroke-width="2" opacity=".85" transform="rotate(-28 900 282)">
+  <animateTransform attributeName="transform" additive="sum" type="rotate" from="0 900 282" to="360 900 282" dur="24s" repeatCount="indefinite"/>
+ </ellipse>
+ <circle cx="900" cy="282" r="180" fill="none" stroke="url(#gold)" stroke-width="2" stroke-dasharray="90 1040" filter="url(#glow)">
+  <animateTransform attributeName="transform" type="rotate" from="360 900 282" to="0 900 282" dur="13s" repeatCount="indefinite"/>
+ </circle>
+ <circle cx="900" cy="282" r="172" fill="#111827" stroke="#c4b5fd" stroke-opacity=".5" stroke-width="2"/>
+ <g clip-path="url(#portraitClip)">
+  <image href="https://res.cloudinary.com/dfjttwg1q/image/upload/c_fill,g_face,w_700,h_700/v1795849472/single-school/mqpjawalyuxcdm2da3xg.png" x="728" y="110" width="344" height="344" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="728" y="110" width="344" height="344" fill="#38bdf8" opacity=".06"/>
+  <path d="M728 210H1072" stroke="#a5f3fc" stroke-opacity=".25" stroke-width="2">
+   <animate attributeName="y1" values="110;454;110" dur="7s" repeatCount="indefinite"/><animate attributeName="y2" values="110;454;110" dur="7s" repeatCount="indefinite"/>
+  </path>
+ </g>
+ <circle cx="900" cy="282" r="180" fill="none" stroke="url(#neon)" stroke-width="3" filter="url(#glow)"/>
+ <circle cx="1085" cy="212" r="8" fill="#67e8f9" filter="url(#glow)"><animate attributeName="r" values="5;10;5" dur="2s" repeatCount="indefinite"/></circle>
+ <circle cx="742" cy="390" r="6" fill="#e879f9" filter="url(#glow)"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" repeatCount="indefinite"/></circle>
+ <circle cx="1014" cy="456" r="4" fill="#fef08a"><animate attributeName="cy" values="456;440;456" dur="3s" repeatCount="indefinite"/></circle>
+</g>
+<g transform="translate(790 520)">
+ <rect width="330" height="54" rx="16" fill="#0b1224" stroke="#64748b" stroke-opacity=".45"/>
+ <circle cx="22" cy="19" r="4" fill="#fb7185"/><circle cx="37" cy="19" r="4" fill="#fbbf24"/><circle cx="52" cy="19" r="4" fill="#4ade80"/>
+ <text x="22" y="40" fill="#a5f3fc" font-family="monospace" font-size="13">dream_big(); ship(); repeat();</text>
+ <rect x="22" y="46" width="70" height="2" rx="1" fill="url(#neon)"><animate attributeName="width" values="20;240;70" dur="4s" repeatCount="indefinite"/></rect>
+</g>
+<g fill="#e0e7ff">
+ <circle cx="670" cy="100" r="2"><animate attributeName="opacity" values=".1;1;.1" dur="3s" repeatCount="indefinite"/></circle>
+ <circle cx="1120" cy="370" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
+ <circle cx="640" cy="470" r="2"><animate attributeName="cy" values="470;450;470" dur="4s" repeatCount="indefinite"/></circle>
+ <circle cx="1140" cy="120" r="2"><animate attributeName="cy" values="120;140;120" dur="3.5s" repeatCount="indefinite"/></circle>
+</g>
+</svg>
