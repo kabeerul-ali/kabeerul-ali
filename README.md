@@ -1,24 +1,21 @@
 <!-- ===================== PROFILE INTRO ===================== -->
 
-<table>
-  <tr>
-    <td width="30%" align="center" valign="middle">
-      <img src="./assets/neon-developer-rotation.gif" width="100%" alt="Kabeerul Ali — animated neon developer portrait" />
-    </td>
-    <td width="70%" valign="middle">
-      <h1>Hi, I'm Kabeerul Ali 👋</h1>
-      <h3>Full-Stack MERN Developer | Computer Science Engineer</h3>
-      <p>I design and build practical web applications, combining clean, responsive user interfaces with reliable backend services. I enjoy taking an idea from its first interface to the APIs, data models, authentication, and integrations that make it work as a complete product.</p>
-      <p>My core stack is MongoDB, Express.js, React, and Node.js. I also work with vanilla web technologies, REST APIs, third-party services, and cloud-based media workflows.</p>
-      <p>
-        <a href="https://github.com/kabeerul-ali">GitHub</a> ·
-        <a href="mailto:kabeerulali@gmail.com">Email</a> ·
-        <a href="https://linkedin.com/in/kabeerul-ali">LinkedIn</a>
-      </p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/neon-developer-rotation.gif" width="100%" alt="Kabeerul Ali — animated neon developer portrait" />
+</p>
 
+<h1 align="center">Hi, I'm Kabeerul Ali 👋</h1>
+<h3 align="center">Full-Stack MERN Developer | Computer Science Engineer</h3>
+
+<p align="center">
+  I design and build practical web applications, combining polished user experiences with reliable backend services.
+</p>
+
+<p align="center">
+  <a href="https://github.com/kabeerul-ali">GitHub</a> ·
+  <a href="mailto:kabeerulali@gmail.com">Email</a> ·
+  <a href="https://linkedin.com/in/kabeerul-ali">LinkedIn</a>
+</p>
 ---
 
 ## 🚀 Project Portfolio
