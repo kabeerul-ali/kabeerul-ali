@@ -38,7 +38,8 @@
       <animateTransform attributeName="transform" type="rotate" from="0 930 246" to="-360 930 246" dur="18s" repeatCount="indefinite"/>
     </circle>
     <circle cx="930" cy="246" r="126" fill="#0f172a" stroke="#94a3b8" stroke-opacity=".5" stroke-width="2"/>
-    <image href="https://res.cloudinary.com/dfjttwg1q/image/upload/v1795849472/single-school/mqpjawalyuxcdm2da3xg.png" x="804" y="120" width="252" height="252" preserveAspectRatio="xMidYMid slice" clip-path="url(#portrait)"/>
+    <circle cx="930" cy="246" r="126" fill="#111b35"/>
+    <text x="930" y="268" text-anchor="middle" fill="#e0f2fe" font-family="Arial,sans-serif" font-size="76" font-weight="700">KA</text>
     <circle cx="930" cy="246" r="132" fill="none" stroke="url(#accent)" stroke-width="3" opacity=".8"/>
     <circle cx="1058" cy="202" r="7" fill="#38bdf8" filter="url(#glow)"><animate attributeName="opacity" values=".3;1;.3" dur="2s" repeatCount="indefinite"/></circle>
     <circle cx="814" cy="324" r="6" fill="#a78bfa" filter="url(#glow)"><animate attributeName="opacity" values="1;.25;1" dur="2.8s" repeatCount="indefinite"/></circle>
