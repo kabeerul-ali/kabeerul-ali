@@ -6,14 +6,15 @@
       <img src="https://res.cloudinary.com/dfjttwg1q/image/upload/v1795849472/single-school/mqpjawalyuxcdm2da3xg.png" width="240" alt="Kabeerul Ali — profile portrait" />
     </td>
     <td width="70%" valign="middle">
-      <h1>Hi, I'm Kabeerul Ali 👋</h1>
-      <h3>Full-Stack MERN Developer | Computer Science Engineer</h3>
-      <p>I design and build practical web applications, combining clean, responsive user interfaces with reliable backend services. I enjoy taking an idea from its first interface to the APIs, data models, authentication, and integrations that make it work as a complete product.</p>
-      <p>My core stack is MongoDB, Express.js, React, and Node.js. I also work with vanilla web technologies, REST APIs, third-party services, and cloud-based media workflows.</p>
+      <h1>Hey, I'm Kabeerul Ali 👨‍💻</h1>
+      <h3>Full-Stack Developer · MERN Stack · Computer Science Engineer</h3>
+      <p><strong>I turn ideas into useful, polished web experiences.</strong> I build across the stack—from responsive React interfaces to secure backend APIs, database models, authentication flows, and third-party integrations.</p>
+      <p>I enjoy solving real problems, refining the details that make products feel intuitive, and writing maintainable code that can grow with the product. My everyday toolkit includes MongoDB, Express.js, React, Node.js, JavaScript, and modern web APIs.</p>
+      <p><strong>Building useful products. Shipping thoughtful code. Learning every day.</strong></p>
       <p>
-        <a href="https://github.com/kabeerul-ali">GitHub</a> ·
-        <a href="mailto:kabeerulali@gmail.com">Email</a> ·
-        <a href="https://linkedin.com/in/kabeerul-ali">LinkedIn</a>
+        <a href="https://github.com/kabeerul-ali"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+        <a href="mailto:kabeerulali@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+        <a href="https://linkedin.com/in/kabeerul-ali"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
       </p>
     </td>
   </tr>
