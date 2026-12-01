@@ -33,18 +33,18 @@ All **10 published projects**, shown in ascending database display order (0–3 
       <h3>00 · Hyperlocal Grocery Marketplace — Multi-Vendor SaaS</h3>
       <p>A MERN modular-monolith marketplace designed to connect customers with independent nearby grocery shops. The repository documents customer and shop authentication, email OTP, paid shop registration, administrator approval, configurable shop order quotas, Razorpay payment workflows, and Cash-on-Delivery orders. Product and inventory implementation is documented as in progress, so this is not presented as a finished production service.</p>
       <p><strong>Technologies</strong><br />
-        <img src="https://img.shields.io/badge/React-555555?style=flat-square" alt="React" />
-        <img src="https://img.shields.io/badge/Vite-555555?style=flat-square" alt="Vite" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=20232A" alt="React" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=FFFFFF" alt="Vite" />
         <img src="https://img.shields.io/badge/Node.js-555555?style=flat-square" alt="Node.js" />
         <img src="https://img.shields.io/badge/Express.js-555555?style=flat-square" alt="Express.js" />
-        <img src="https://img.shields.io/badge/MongoDB-555555?style=flat-square" alt="MongoDB" />
-        <img src="https://img.shields.io/badge/Mongoose-555555?style=flat-square" alt="Mongoose" />
-        <img src="https://img.shields.io/badge/JWT-555555?style=flat-square" alt="JWT" />
-        <img src="https://img.shields.io/badge/Razorpay-555555?style=flat-square" alt="Razorpay" />
-        <img src="https://img.shields.io/badge/Cloudinary-555555?style=flat-square" alt="Cloudinary" />
-        <img src="https://img.shields.io/badge/Nodemailer-555555?style=flat-square" alt="Nodemailer" />
-        <img src="https://img.shields.io/badge/Zod-555555?style=flat-square" alt="Zod" />
-        <img src="https://img.shields.io/badge/REST_API-555555?style=flat-square" alt="REST API" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=FFFFFF" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=FFFFFF" alt="Mongoose" />
+        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=FFFFFF" alt="JWT" />
+        <img src="https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=FFFFFF" alt="Razorpay" />
+        <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=FFFFFF" alt="Cloudinary" />
+        <img src="https://img.shields.io/badge/Nodemailer-22A7F0?style=flat-square&logo=gmail&logoColor=FFFFFF" alt="Nodemailer" />
+        <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=FFFFFF" alt="Zod" />
+        <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square&logo=swagger&logoColor=FFFFFF" alt="REST API" />
       </p>
       <p><strong>Category:</strong> SaaS &amp; Full-Stack Development</p>
       <p><a href="https://github.com/kabeerul-ali/SAAS-kabeer-Grocery-Market"><strong>Source Code ↗</strong></a></p>
@@ -54,18 +54,18 @@ All **10 published projects**, shown in ascending database display order (0–3 
       <h3>01 · School Management System — Education Platform</h3>
       <p>A full-stack school platform covering academic administration and parent-facing workflows. Its showcase documents role-based workspaces for administrators, headmasters, teachers, examiners, accountants, and admission staff, along with attendance, examinations, results, student and faculty records, fees, admissions, and a public school website.</p>
       <p><strong>Technologies</strong><br />
-        <img src="https://img.shields.io/badge/React-555555?style=flat-square" alt="React" />
-        <img src="https://img.shields.io/badge/Vite-555555?style=flat-square" alt="Vite" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=20232A" alt="React" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=FFFFFF" alt="Vite" />
         <img src="https://img.shields.io/badge/Node.js-555555?style=flat-square" alt="Node.js" />
         <img src="https://img.shields.io/badge/Express.js-555555?style=flat-square" alt="Express.js" />
-        <img src="https://img.shields.io/badge/MongoDB-555555?style=flat-square" alt="MongoDB" />
-        <img src="https://img.shields.io/badge/Mongoose-555555?style=flat-square" alt="Mongoose" />
-        <img src="https://img.shields.io/badge/JWT-555555?style=flat-square" alt="JWT" />
-        <img src="https://img.shields.io/badge/Cloudinary-555555?style=flat-square" alt="Cloudinary" />
-        <img src="https://img.shields.io/badge/Nodemailer-555555?style=flat-square" alt="Nodemailer" />
-        <img src="https://img.shields.io/badge/Zod-555555?style=flat-square" alt="Zod" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=FFFFFF" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=FFFFFF" alt="Mongoose" />
+        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=FFFFFF" alt="JWT" />
+        <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=FFFFFF" alt="Cloudinary" />
+        <img src="https://img.shields.io/badge/Nodemailer-22A7F0?style=flat-square&logo=gmail&logoColor=FFFFFF" alt="Nodemailer" />
+        <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=FFFFFF" alt="Zod" />
         <img src="https://img.shields.io/badge/Recharts-555555?style=flat-square" alt="Recharts" />
-        <img src="https://img.shields.io/badge/REST_API-555555?style=flat-square" alt="REST API" />
+        <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square&logo=swagger&logoColor=FFFFFF" alt="REST API" />
       </p>
       <p><strong>Category:</strong> Full-Stack Development</p>
       <p><a href="https://schoolmanangementbykabeer.netlify.app/"><strong>↗ Live Demo</strong></a> &nbsp;·&nbsp; <a href="https://github.com/kabeerul-ali/Schoole-manage-ment"><strong>Source Code ↗</strong></a></p>
@@ -77,17 +77,17 @@ All **10 published projects**, shown in ascending database display order (0–3 
       <h3>02 · Kabeer Manager — AI Creative Operations Suite</h3>
       <p>A private, authenticated creative-operations workspace that brings social publishing and AI-assisted media tools into one dashboard. The repository documents Instagram Reel publishing, YouTube channel and video workflows, AI chat, cloud media management, dialogue-based voice generation, and AI image generation. External integrations require valid provider credentials and permissions.</p>
       <p><strong>Technologies</strong><br />
-        <img src="https://img.shields.io/badge/React_19-555555?style=flat-square" alt="React 19" />
-        <img src="https://img.shields.io/badge/Vite-555555?style=flat-square" alt="Vite" />
-        <img src="https://img.shields.io/badge/React_Router-555555?style=flat-square" alt="React Router" />
+        <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=20232A" alt="React 19" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=FFFFFF" alt="Vite" />
+        <img src="https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=FFFFFF" alt="React Router" />
         <img src="https://img.shields.io/badge/Node.js-555555?style=flat-square" alt="Node.js" />
         <img src="https://img.shields.io/badge/Express.js-555555?style=flat-square" alt="Express.js" />
-        <img src="https://img.shields.io/badge/MongoDB-555555?style=flat-square" alt="MongoDB" />
-        <img src="https://img.shields.io/badge/Mongoose-555555?style=flat-square" alt="Mongoose" />
-        <img src="https://img.shields.io/badge/JWT-555555?style=flat-square" alt="JWT" />
-        <img src="https://img.shields.io/badge/Cloudinary-555555?style=flat-square" alt="Cloudinary" />
-        <img src="https://img.shields.io/badge/Google_APIs-555555?style=flat-square" alt="Google APIs" />
-        <img src="https://img.shields.io/badge/Groq_AI-555555?style=flat-square" alt="Groq AI" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=FFFFFF" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=FFFFFF" alt="Mongoose" />
+        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=FFFFFF" alt="JWT" />
+        <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=FFFFFF" alt="Cloudinary" />
+        <img src="https://img.shields.io/badge/Google_APIs-4285F4?style=flat-square&logo=google&logoColor=FFFFFF" alt="Google APIs" />
+        <img src="https://img.shields.io/badge/Groq_AI-F55036?style=flat-square&logo=groq&logoColor=FFFFFF" alt="Groq AI" />
       </p>
       <p><strong>Category:</strong> AI &amp; Full-Stack Development</p>
       <p><a href="https://kabeer-manager-insta.netlify.app/"><strong>↗ Live Demo</strong></a> &nbsp;·&nbsp; <a href="https://github.com/kabeerul-ali/instagram"><strong>Source Code ↗</strong></a></p>
@@ -97,16 +97,16 @@ All **10 published projects**, shown in ascending database display order (0–3 
       <h3>03 · Kabeer Library — Digital Reading Platform</h3>
       <p>A MERN-based digital library where visitors can read available free books and registered readers can unlock premium reading access. The documented platform includes email OTP verification, Razorpay payments, coupon support, user account management, book administration, and analytics. Books are read online rather than downloaded.</p>
       <p><strong>Technologies</strong><br />
-        <img src="https://img.shields.io/badge/React-555555?style=flat-square" alt="React" />
-        <img src="https://img.shields.io/badge/Vite-555555?style=flat-square" alt="Vite" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=20232A" alt="React" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=FFFFFF" alt="Vite" />
         <img src="https://img.shields.io/badge/Node.js-555555?style=flat-square" alt="Node.js" />
         <img src="https://img.shields.io/badge/Express.js-555555?style=flat-square" alt="Express.js" />
-        <img src="https://img.shields.io/badge/MongoDB-555555?style=flat-square" alt="MongoDB" />
-        <img src="https://img.shields.io/badge/Mongoose-555555?style=flat-square" alt="Mongoose" />
-        <img src="https://img.shields.io/badge/JWT-555555?style=flat-square" alt="JWT" />
-        <img src="https://img.shields.io/badge/Razorpay-555555?style=flat-square" alt="Razorpay" />
-        <img src="https://img.shields.io/badge/Nodemailer-555555?style=flat-square" alt="Nodemailer" />
-        <img src="https://img.shields.io/badge/REST_API-555555?style=flat-square" alt="REST API" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=FFFFFF" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=FFFFFF" alt="Mongoose" />
+        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=FFFFFF" alt="JWT" />
+        <img src="https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=FFFFFF" alt="Razorpay" />
+        <img src="https://img.shields.io/badge/Nodemailer-22A7F0?style=flat-square&logo=gmail&logoColor=FFFFFF" alt="Nodemailer" />
+        <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square&logo=swagger&logoColor=FFFFFF" alt="REST API" />
       </p>
       <p><strong>Category:</strong> Full-Stack Development</p>
       <p><a href="https://kabeerlibrary.netlify.app/"><strong>↗ Live Demo</strong></a> &nbsp;·&nbsp; <a href="https://github.com/kabeerul-ali/Kabeer-Library"><strong>Source Code ↗</strong></a></p>
@@ -118,16 +118,16 @@ All **10 published projects**, shown in ascending database display order (0–3 
       <h3>05 · MailFlow — Email Campaign &amp; Reply Manager</h3>
       <p>A full-stack email campaign manager for sending single or personalized batch emails and maintaining MongoDB-backed sending history. Its reply inbox synchronizes incoming Gmail messages using email-thread headers, with a conservative sender-and-subject fallback. The dashboard includes campaign overview, sent history, searchable replies, unread tracking, and SMTP/IMAP health visibility. The repository recommends private/trusted deployment until stronger user and mailbox isolation is implemented.</p>
       <p><strong>Technologies</strong><br />
-        <img src="https://img.shields.io/badge/React-555555?style=flat-square" alt="React" />
-        <img src="https://img.shields.io/badge/Vite-555555?style=flat-square" alt="Vite" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=20232A" alt="React" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=FFFFFF" alt="Vite" />
         <img src="https://img.shields.io/badge/Node.js-555555?style=flat-square" alt="Node.js" />
         <img src="https://img.shields.io/badge/Express.js-555555?style=flat-square" alt="Express.js" />
-        <img src="https://img.shields.io/badge/MongoDB-555555?style=flat-square" alt="MongoDB" />
-        <img src="https://img.shields.io/badge/Mongoose-555555?style=flat-square" alt="Mongoose" />
-        <img src="https://img.shields.io/badge/Nodemailer-555555?style=flat-square" alt="Nodemailer" />
-        <img src="https://img.shields.io/badge/SMTP-555555?style=flat-square" alt="SMTP" />
-        <img src="https://img.shields.io/badge/IMAP-555555?style=flat-square" alt="IMAP" />
-        <img src="https://img.shields.io/badge/REST_API-555555?style=flat-square" alt="REST API" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=FFFFFF" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=FFFFFF" alt="Mongoose" />
+        <img src="https://img.shields.io/badge/Nodemailer-22A7F0?style=flat-square&logo=gmail&logoColor=FFFFFF" alt="Nodemailer" />
+        <img src="https://img.shields.io/badge/SMTP-4A90E2?style=flat-square&logo=maildotru&logoColor=FFFFFF" alt="SMTP" />
+        <img src="https://img.shields.io/badge/IMAP-6A5ACD?style=flat-square&logo=maildotru&logoColor=FFFFFF" alt="IMAP" />
+        <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square&logo=swagger&logoColor=FFFFFF" alt="REST API" />
       </p>
       <p><strong>Category:</strong> Full-Stack Development</p>
       <p><a href="https://email-manage.netlify.app/"><strong>↗ Live Demo</strong></a> &nbsp;·&nbsp; <a href="https://github.com/kabeerul-ali/Email-Management"><strong>Source Code ↗</strong></a></p>
@@ -137,16 +137,16 @@ All **10 published projects**, shown in ascending database display order (0–3 
       <h3>06 · Claude AI Workspace — Chats, Notes &amp; Instructions</h3>
       <p>A protected AI workspace with administrator authentication and dedicated chat, notes, and custom-instruction areas. The backend integrates AWS Bedrock Runtime and persists workspace data with MongoDB. AI-provider availability depends on configured AWS credentials and model access.</p>
       <p><strong>Technologies</strong><br />
-        <img src="https://img.shields.io/badge/React-555555?style=flat-square" alt="React" />
-        <img src="https://img.shields.io/badge/Vite-555555?style=flat-square" alt="Vite" />
-        <img src="https://img.shields.io/badge/React_Router-555555?style=flat-square" alt="React Router" />
-        <img src="https://img.shields.io/badge/React_Markdown-555555?style=flat-square" alt="React Markdown" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=20232A" alt="React" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=FFFFFF" alt="Vite" />
+        <img src="https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=FFFFFF" alt="React Router" />
+        <img src="https://img.shields.io/badge/React_Markdown-61DAFB?style=flat-square&logo=react&logoColor=20232A" alt="React Markdown" />
         <img src="https://img.shields.io/badge/Node.js-555555?style=flat-square" alt="Node.js" />
         <img src="https://img.shields.io/badge/Express.js-555555?style=flat-square" alt="Express.js" />
-        <img src="https://img.shields.io/badge/MongoDB-555555?style=flat-square" alt="MongoDB" />
-        <img src="https://img.shields.io/badge/Mongoose-555555?style=flat-square" alt="Mongoose" />
-        <img src="https://img.shields.io/badge/AWS_Bedrock-555555?style=flat-square" alt="AWS Bedrock" />
-        <img src="https://img.shields.io/badge/JWT-555555?style=flat-square" alt="JWT" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=FFFFFF" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=FFFFFF" alt="Mongoose" />
+        <img src="https://img.shields.io/badge/AWS_Bedrock-232F3E?style=flat-square&logo=amazonaws&logoColor=FFFFFF" alt="AWS Bedrock" />
+        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=FFFFFF" alt="JWT" />
       </p>
       <p><strong>Category:</strong> AI &amp; Full-Stack Development</p>
       <p><a href="https://github.com/kabeerul-ali/claude-api"><strong>Source Code ↗</strong></a></p>
@@ -158,12 +158,12 @@ All **10 published projects**, shown in ascending database display order (0–3 
       <h3>07 · Cosmic Explorer — Explore the Universe</h3>
       <p>An interactive space-discovery website focused on planets, galaxies, stars, nebulae, and black holes. The project combines educational content, immersive visuals, animations, and astronomy imagery, including NASA-related imagery and data integrations.</p>
       <p><strong>Technologies</strong><br />
-        <img src="https://img.shields.io/badge/HTML5-555555?style=flat-square" alt="HTML5" />
-        <img src="https://img.shields.io/badge/CSS3-555555?style=flat-square" alt="CSS3" />
-        <img src="https://img.shields.io/badge/JavaScript-555555?style=flat-square" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/NASA_APIs-555555?style=flat-square" alt="NASA APIs" />
-        <img src="https://img.shields.io/badge/REST_API-555555?style=flat-square" alt="REST API" />
-        <img src="https://img.shields.io/badge/Responsive_Web_Design-555555?style=flat-square" alt="Responsive Web Design" />
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=FFFFFF" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=FFFFFF" alt="CSS3" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/NASA_APIs-0B3D91?style=flat-square&logo=nasa&logoColor=FFFFFF" alt="NASA APIs" />
+        <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square&logo=swagger&logoColor=FFFFFF" alt="REST API" />
+        <img src="https://img.shields.io/badge/Responsive_Web_Design-6C63FF?style=flat-square&logo=googlechrome&logoColor=FFFFFF" alt="Responsive Web Design" />
       </p>
       <p><strong>Category:</strong> Frontend &amp; API Integration</p>
       <p><a href="https://exploreuniversebykabeer.netlify.app/"><strong>↗ Live Demo</strong></a> &nbsp;·&nbsp; <a href="https://github.com/kabeerul-ali/Explore-universe"><strong>Source Code ↗</strong></a></p>
@@ -173,12 +173,12 @@ All **10 published projects**, shown in ascending database display order (0–3 
       <h3>08 · Weather Forecast — Live Weather Dashboard</h3>
       <p>A responsive weather dashboard that presents current conditions and forecast information with visual summaries. The repository includes separate data and graph modules and a weather-data integration.</p>
       <p><strong>Technologies</strong><br />
-        <img src="https://img.shields.io/badge/HTML5-555555?style=flat-square" alt="HTML5" />
-        <img src="https://img.shields.io/badge/CSS3-555555?style=flat-square" alt="CSS3" />
-        <img src="https://img.shields.io/badge/JavaScript-555555?style=flat-square" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=FFFFFF" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=FFFFFF" alt="CSS3" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000" alt="JavaScript" />
         <img src="https://img.shields.io/badge/Open-Meteo_API-555555?style=flat-square" alt="Open-Meteo API" />
-        <img src="https://img.shields.io/badge/REST_API-555555?style=flat-square" alt="REST API" />
-        <img src="https://img.shields.io/badge/Chart_Visualization-555555?style=flat-square" alt="Chart Visualization" />
+        <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square&logo=swagger&logoColor=FFFFFF" alt="REST API" />
+        <img src="https://img.shields.io/badge/Chart_Visualization-FF6384?style=flat-square&logo=chartdotjs&logoColor=FFFFFF" alt="Chart Visualization" />
       </p>
       <p><strong>Category:</strong> Frontend &amp; API Integration</p>
       <p><a href="https://weatherbykabeer.netlify.app/"><strong>↗ Live Demo</strong></a> &nbsp;·&nbsp; <a href="https://github.com/kabeerul-ali/weather-forcasting"><strong>Source Code ↗</strong></a></p>
@@ -190,11 +190,11 @@ All **10 published projects**, shown in ascending database display order (0–3 
       <h3>09 · Currency Converter — Exchange Rate Tool</h3>
       <p>A lightweight browser-based currency converter with currency and country selection, flag assets, and exchange-rate data retrieval. The interface is built with vanilla web technologies and updates conversion data after the user initiates an exchange.</p>
       <p><strong>Technologies</strong><br />
-        <img src="https://img.shields.io/badge/HTML5-555555?style=flat-square" alt="HTML5" />
-        <img src="https://img.shields.io/badge/CSS3-555555?style=flat-square" alt="CSS3" />
-        <img src="https://img.shields.io/badge/JavaScript-555555?style=flat-square" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/Exchange_Rate_API-555555?style=flat-square" alt="Exchange Rate API" />
-        <img src="https://img.shields.io/badge/REST_API-555555?style=flat-square" alt="REST API" />
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=FFFFFF" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=FFFFFF" alt="CSS3" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Exchange_Rate_API-2E8B57?style=flat-square&logo=cashapp&logoColor=FFFFFF" alt="Exchange Rate API" />
+        <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square&logo=swagger&logoColor=FFFFFF" alt="REST API" />
       </p>
       <p><strong>Category:</strong> Frontend &amp; API Integration</p>
       <p><a href="https://currencyconverterbykabeer.netlify.app/"><strong>↗ Live Demo</strong></a> &nbsp;·&nbsp; <a href="https://github.com/kabeerul-ali/CUrrency-converter"><strong>Source Code ↗</strong></a></p>
@@ -204,10 +204,10 @@ All **10 published projects**, shown in ascending database display order (0–3 
       <h3>10 · World Explorer — Wonders, Mountains &amp; Geography</h3>
       <p>An educational discovery website that organizes information about the Seven Wonders of the World, mountains, the universe, and geography into browsable sections. The repository is a static HTML, CSS, and JavaScript website with supporting content pages and visual assets.</p>
       <p><strong>Technologies</strong><br />
-        <img src="https://img.shields.io/badge/HTML5-555555?style=flat-square" alt="HTML5" />
-        <img src="https://img.shields.io/badge/CSS3-555555?style=flat-square" alt="CSS3" />
-        <img src="https://img.shields.io/badge/JavaScript-555555?style=flat-square" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/Responsive_Web_Design-555555?style=flat-square" alt="Responsive Web Design" />
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=FFFFFF" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=FFFFFF" alt="CSS3" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Responsive_Web_Design-6C63FF?style=flat-square&logo=googlechrome&logoColor=FFFFFF" alt="Responsive Web Design" />
       </p>
       <p><strong>Category:</strong> Frontend Development</p>
       <p><a href="https://kabeerblog.netlify.app/"><strong>↗ Live Demo</strong></a> &nbsp;·&nbsp; <a href="https://github.com/kabeerul-ali/kabeer-blog"><strong>Source Code ↗</strong></a></p>
