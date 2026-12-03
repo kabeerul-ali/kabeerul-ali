@@ -67,10 +67,6 @@ I'm continuing to strengthen my full-stack JavaScript skills, deepen my understa
 
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=kabeerul-ali&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-## ✍️ Developer Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
 ## 🔝 Top Contributed Repositories
 
 ![](https://github-contributor-stats.vercel.app/api?username=kabeerul-ali&limit=5&theme=dark&combine_all_yearly_contributions=true)
