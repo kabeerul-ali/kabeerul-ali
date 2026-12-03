@@ -1,7 +1,7 @@
 <!-- ===================== PROFILE INTRO ===================== -->
 
 <div align="center">
-  <img src="./assets/profile-orbit.svg" width="220" alt="Kabeerul Ali — animated profile portrait" />
+  <img src="./assets/profile-entrance.svg" width="220" alt="Kabeerul Ali — animated profile portrait" />
   <h1>Hey, I'm Kabeerul Ali 👨‍💻</h1>
 </div>
 
