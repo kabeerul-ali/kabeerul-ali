@@ -1,12 +1,11 @@
 <!-- ===================== PROFILE INTRO ===================== -->
 
-<table>
-  <tr>
-    <td width="30%" align="center" valign="middle">
-      <img src="https://res.cloudinary.com/dfjttwg1q/image/upload/v1795849472/single-school/mqpjawalyuxcdm2da3xg.png" width="240" alt="Kabeerul Ali — profile portrait" />
-    </td>
-    <td width="70%" valign="middle">
-      <h1>Hey, I'm Kabeerul Ali 👨‍💻</h1>
+<div align="center">
+  <img src="https://res.cloudinary.com/dfjttwg1q/image/upload/v1795849472/single-school/mqpjawalyuxcdm2da3xg.png" width="200" alt="Kabeerul Ali — profile portrait" />
+  <h1>Hey, I'm Kabeerul Ali 👨‍💻</h1>
+</div>
+
+<div align="center">
       <h3>Full-Stack Developer · MERN Stack · Computer Science Engineer</h3>
       <p><strong>I turn ideas into useful, polished web experiences.</strong> I build across the stack—from responsive React interfaces to secure backend APIs, database models, authentication flows, and third-party integrations.</p>
       <p>I enjoy solving real problems, refining the details that make products feel intuitive, and writing maintainable code that can grow with the product. My everyday toolkit includes MongoDB, Express.js, React, Node.js, JavaScript, and modern web APIs.</p>
@@ -16,9 +15,7 @@
         <a href="mailto:kabeerulali@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
         <a href="https://linkedin.com/in/kabeerul-ali"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
       </p>
-    </td>
-  </tr>
-</table>
+</div>
 
 ---
 
@@ -49,10 +46,10 @@ I have worked with JWT-based authentication, protected routes, and password hash
 ### Product thinking & problem solving
 I like understanding the requirement before implementing it, splitting larger features into manageable steps, and testing how the pieces work together. Debugging, refining existing functionality, and improving the overall experience are important parts of my development process—not just the initial build.
 
+**My goal:** To grow as a capable Full-Stack Software Engineer and create impactful digital products through thoughtful design and dependable engineering.
+
 ### Current direction
 I'm continuing to strengthen my full-stack JavaScript skills, deepen my understanding of API design and database architecture, and build projects that solve practical problems. I value continuous learning, consistency, and writing code that another developer can understand and extend.
-
-**My goal:** To grow as a capable Full-Stack Software Engineer and create impactful digital products through thoughtful design and dependable engineering.
 
 ---
 
