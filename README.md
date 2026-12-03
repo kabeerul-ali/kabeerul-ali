@@ -1,7 +1,7 @@
 <!-- ===================== PROFILE INTRO ===================== -->
 
 <div align="center">
-  <img src="https://res.cloudinary.com/dfjttwg1q/image/upload/v1795849472/single-school/mqpjawalyuxcdm2da3xg.png" width="200" alt="Kabeerul Ali — profile portrait" />
+  <img src="./assets/profile-entrance.svg" width="300" alt="Kabeerul Ali — animated profile portrait" />
   <h1>Hey, I'm Kabeerul Ali 👨‍💻</h1>
 </div>
 
