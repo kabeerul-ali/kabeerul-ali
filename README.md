@@ -121,7 +121,7 @@ A selection of my published work, from full-stack platforms and AI-powered tools
               <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square&logo=swagger&logoColor=FFFFFF" alt="REST API" />
             </p>
             <p><strong>Category:</strong> Full-Stack Development</p>
-            <p><a href="https://schoolmanangementbykabeer.netlify.app/"><strong>↗ Live Demo</strong></a> &nbsp;·&nbsp; <a href="https://github.com/kabeerul-ali/Schoole-manage-ment"><strong>Source Code ↗</strong></a></p>
+            <p><a href="https://kabeer-grocery-market.netlify.app/"><strong>↗ Live Demo</strong></a> &nbsp;·&nbsp; <a href="https://github.com/kabeerul-ali/Schoole-manage-ment"><strong>Source Code ↗</strong></a></p>
     </td>
   </tr>
   <tr>
