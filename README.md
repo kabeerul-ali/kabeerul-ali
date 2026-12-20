@@ -86,6 +86,7 @@ I focus on reusable components, REST API development, authentication, database m
 <tr>
 <td width="50%" valign="top">
 <h3>Kabeerul's Team</h3>
+  <a href="https://kabeeruls-team.netlify.app/"><img src="https://res.cloudinary.com/dfjttwg1q/image/upload/v1797791318/qcwkum6tuacabxtt4czp.png" width="100%" alt="Kabeer Grocery Market preview" /></a>
 <p>Team platform with employee and admin portals, project management and real-time chat. Includes clearly labeled demo member profiles.</p>
 <p><strong>Stack:</strong> React · Express · MongoDB · Socket.IO</p>
 <p><a href="https://kabeeruls-team.netlify.app/">Live Demo</a></p>
