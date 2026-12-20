@@ -54,6 +54,7 @@ I focus on reusable components, REST API development, authentication, database m
 <tr>
 <td width="50%" valign="top">
 <h3>Meterwise — LLM Cost Optimizer</h3>
+  <a href="https://meterwise-optimizer.netlify.app/"><img src="https://res.cloudinary.com/dfjttwg1q/image/upload/v1797791318/qcwkum6tuacabxtt4czp.png" width="100%" alt="Kabeer Grocery Market preview" /></a>
 <p>Compare estimated LLM API costs across providers and workload configurations.</p>
 <p><strong>Stack:</strong> React · TypeScript · Express · PostgreSQL · Gemini</p>
 <p><a href="https://meterwise-optimizer.netlify.app/">Live Demo</a></p>
