@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-entrance.svg" width="300" alt="Kabeerul Ali — animated profile portrait" />
+  <!-- <img src="./assets/profile-entrance.svg" width="300" alt="Kabeerul Ali — animated profile portrait" /> -->
   <h1>Hi, I'm Kabeerul Ali 👋</h1>
   <h3>MERN Stack Developer | Full Stack Web Development</h3>
   <p>Building responsive interfaces, REST APIs and database-driven web applications.</p>
